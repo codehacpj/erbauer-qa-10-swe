@@ -1,0 +1,9 @@
+{
+  "name": "qa-10-swe-invoices",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check src/pdfRenderer.js && node --check src/storage.js && node --check src/mailer.js && node --check src/invoiceApi.js"
+  }
+}
