@@ -4,6 +4,6 @@
   "type": "module",
   "scripts": {
     "test": "node --test",
-    "lint": "node --check src/pdfRenderer.js && node --check src/storage.js && node --check src/mailer.js && node --check src/invoiceApi.js"
+    "lint": "node --check src/pdfRenderer.js && node --check src/storage.js && node --check src/mailer.js && node --check src/invoiceApi.js && node --check src/jobQueue.js && node --check src/invoiceWorker.js"
   }
 }
